@@ -1,2 +1,2 @@
 # JCtex
-Minecraft LCE texture pack
+Minecraft texture pack
